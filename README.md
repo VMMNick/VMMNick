@@ -1,5 +1,3 @@
-# Привіт 👋 Я Коля
-
 Full-stack developer, зараз активно будую портфоліо проєктів рівня production.
 - 💼 Відкритий до full-stack / backend позицій
 
