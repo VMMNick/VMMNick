@@ -1,7 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=180&section=header&text=Mykola%20Vorobkanych&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20Backend%20Developer%20%7C%20TypeScript%20%20Node.js%20%20React%20%20PostgreSQL&descAlignY=63&descSize=15" width="100%" />
-</div>
 
+# Mykola Vorobkanych
+**Full-Stack & Backend Developer**  
+`Node.js` · `TypeScript` · `NestJS` · `PostgreSQL` · `Next.js` · `React`
+
+</div>
 ### Про мене
 
 Full-stack розробник із фокусом на серверну архітектуру, реляційні бази даних, фонові черги та сучасні вебзастосунки. Проєктую і доводжу до production повний цикл рішень — від моделювання даних і REST/Webhook API до адаптивного фронтенду та хмарного деплою без зайвих витрат.
