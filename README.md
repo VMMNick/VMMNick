@@ -1,6 +1,4 @@
 <div align="center">
-
-# Mykola Vorobkanych
 **Full-Stack & Backend Developer**  
 `Node.js` · `TypeScript` · `NestJS` · `PostgreSQL` · `Next.js` · `React`
 
