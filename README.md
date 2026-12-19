@@ -43,7 +43,7 @@ Full-stack розробник із фокусом на серверну архі
 
 ### 🚀 Ключові проєкти та інженерні рішення
 
-#### 1. [School Scheduler]([https://github.com/VMMNick/school-scheduler](https://school-scheduler-eosin.vercel.app/login) — Система керування шкільним розкладом
+#### 1. [School Scheduler](https://school-scheduler-eosin.vercel.app/login) — Система керування шкільним розкладом
 Повноцінна full-stack платформа для складання та адміністрування навчальних розкладів з розширенням під роботу кількох закладів освіти.
 - **Ключові можливості:** ізоляція даних між різними школами без перетину записів, рольовий доступ, автоматизовані email-сповіщення через `nodemailer`.
 - **Стек:** `NestJS`, `Prisma`, `PostgreSQL` (Neon), `React`, `TypeScript`, `Vite`, `Tailwind CSS`, `Render`, `Vercel`.
